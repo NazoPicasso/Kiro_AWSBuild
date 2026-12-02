@@ -1,1 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trading Insights Dashboard</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <script src="https://cdn.plot.ly/plotly-2.27.0.min.js"></script>
+</head>
+<body>
+    <div class="app">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-left">
+                <h1>📈 Trading Insights</h1>
+                <span class="subtitle">Personal Signal Dashboard</span>
+            </div>
+            <div class="header-right">
+                <button id="refresh-btn" class="btn btn-primary" onclick="loadSignals()">
+                    ↻ Refresh Signals
+                </button>
+                <span class="last-updated" id="last-updated"></span>
+            </div>
+        </header>
 
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Signal Summary Cards -->
+            <section class="signal-summary" id="signal-summary">
+                <div class="section-header">
+                    <h2>Signal Overview</h2>
+                    <div class="filter-group">
+                        <button class="filter-btn active" data-filter="all">All</button>
+                        <button class="filter-btn" data-filter="BUY">Buy</button>
+                        <button class="filter-btn" data-filter="HOLD">Hold</button>
+                        <button class="filter-btn" data-filter="SELL">Sell</button>
+                    </div>
+                </div>
+                <div class="cards-grid" id="cards-grid">
+                    <div class="loading">Loading signals...</div>
+                </div>
+            </section>
+
+            <!-- Detail Panel (shown when a stock is selected) -->
+            <section class="detail-panel" id="detail-panel" style="display:none;">
+                <div class="detail-header">
+                    <button class="btn btn-ghost" onclick="closeDetail()">← Back</button>
+                    <h2 id="detail-title">Stock Detail</h2>
+                    <button class="btn btn-secondary" id="backtest-btn" onclick="runBacktest()">
+                        🧪 Run Backtest
+                    </button>
+                </div>
+
+                <!-- Signal Badge -->
+                <div class="signal-detail" id="signal-detail"></div>
+
+                <!-- Chart -->
+                <div class="chart-container" id="price-chart"></div>
+
+                <!-- Indicators Breakdown -->
+                <div class="indicators-grid" id="indicators-grid"></div>
+
+                <!-- Stock Info -->
+                <div class="stock-info-panel" id="stock-info-panel"></div>
+
+                <!-- Backtest Results -->
+                <div class="backtest-results" id="backtest-results" style="display:none;"></div>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>⚠️ For educational purposes only. Not financial advice. Always do your own research before trading.</p>
+        </footer>
+    </div>
+
+    <script src="/static/app.js"></script>
+</body>
+</html>

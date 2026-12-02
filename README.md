@@ -1,5 +1,3 @@
-# Kiro_AWSBuild
-
 # Trading Insights Dashboard
 
 A personal, supervised trading signal dashboard that analyzes NASDAQ stocks using technical and fundamental indicators to generate BUY/HOLD/SELL recommendations.
@@ -93,4 +91,4 @@ Edit `config.py` to:
 
 ## Disclaimer
 
-⚠️ This tool is for **educational and personal research purposes only**. It is not financial advice. Always do your own research and consider consulting a financial advisor before making any investment decisions.
+⚠️ This tool is for **educational and personal research purposes only**. It is not financial advice. Always do your own research and consider consulting a financial advisor before making investment decisions.
