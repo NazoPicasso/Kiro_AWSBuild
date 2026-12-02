@@ -91,4 +91,4 @@ Edit `config.py` to:
 
 ## Disclaimer
 
-⚠️ This tool is for **educational and personal research purposes only**. It is not financial advice. Always do your own research and consider consulting a financial advisor before making investment decisions.
+⚠️ This tool is for **educational and personal research purposes only**. It is not financial advice. Always do your own research and consider consulting a financial advisor before making any investment decisions.
